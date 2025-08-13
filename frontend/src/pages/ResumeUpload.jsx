@@ -347,9 +347,9 @@ const ResumeUpload = () => {
 
                 {/* Experience */}
                 <div>
-                  <Label className="text-sm font-semibold text-gray-900 mb-2 block">
+                  <div className="text-sm font-semibold text-gray-900 mb-2 block">
                     WORK EXPERIENCE
-                  </Label>
+                  </div>
                   <div className="space-y-3">
                     {extractedData.experience.map((exp, index) => (
                       <div key={index} className="p-3 bg-gray-50 rounded border-l-4 border-green-400">
