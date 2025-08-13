@@ -260,9 +260,9 @@ const HistoryCommand = () => {
                     {/* Adaptations */}
                     {item.adaptations && (
                       <div>
-                        <Label className="text-xs font-medium text-gray-700 mb-2 block">
+                        <div className="text-xs font-medium text-gray-700 mb-2 block">
                           KEY ADAPTATIONS:
-                        </Label>
+                        </div>
                         <div className="flex flex-wrap gap-1">
                           {item.adaptations.map((adaptation, index) => (
                             <Badge 
