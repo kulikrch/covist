@@ -249,9 +249,9 @@ const HistoryCommand = () => {
 
                     {/* Vacancy Preview */}
                     <div className="bg-gray-50 p-3 rounded border">
-                      <Label className="text-xs font-medium text-gray-700 mb-1 block">
+                      <div className="text-xs font-medium text-gray-700 mb-1 block">
                         VACANCY PREVIEW:
-                      </Label>
+                      </div>
                       <p className="text-sm text-gray-600 line-clamp-2">
                         {item.vacancyPreview}
                       </p>
