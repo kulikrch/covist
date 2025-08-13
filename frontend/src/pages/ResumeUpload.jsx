@@ -368,9 +368,9 @@ const ResumeUpload = () => {
 
                 {/* Education */}
                 <div>
-                  <Label className="text-sm font-semibold text-gray-900 mb-2 block">
+                  <div className="text-sm font-semibold text-gray-900 mb-2 block">
                     EDUCATION
-                  </Label>
+                  </div>
                   <div className="space-y-2">
                     {extractedData.education.map((edu, index) => (
                       <div key={index} className="flex justify-between items-center text-sm">
