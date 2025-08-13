@@ -304,9 +304,9 @@ const ResumeUpload = () => {
               <CardContent className="space-y-6">
                 {/* Personal Info */}
                 <div>
-                  <Label className="text-sm font-semibold text-gray-900 mb-2 block">
+                  <div className="text-sm font-semibold text-gray-900 mb-2 block">
                     PERSONAL INFORMATION
-                  </Label>
+                  </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
                     <div>
                       <span className="text-gray-600">Name:</span>
