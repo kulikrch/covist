@@ -1,34 +1,100 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* CoVist Green Theme */
+:root {
+  --covist-green: #22c55e;
+  --covist-green-dark: #16a34a;
+  --covist-green-light: #4ade80;
+  --covist-green-lighter: #bbf7d0;
+  --covist-green-lightest: #f0fdf4;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.covist-gradient {
+  background: linear-gradient(135deg, var(--covist-green) 0%, var(--covist-green-dark) 100%);
 }
 
-.App-link {
-    color: #61dafb;
+.covist-card {
+  background: white;
+  border: 1px solid var(--covist-green-lighter);
+  box-shadow: 0 4px 6px -1px rgba(34, 197, 94, 0.1);
+  transition: all 0.3s ease;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.covist-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(34, 197, 94, 0.2);
+  transform: translateY(-2px);
+}
+
+.covist-button {
+  background: var(--covist-green);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.covist-button:hover {
+  background: var(--covist-green-dark);
+  transform: translateY(-1px);
+}
+
+.navigation-active {
+  background: var(--covist-green-lighter);
+  color: var(--covist-green-dark);
+  font-weight: 600;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.status-online {
+  background: var(--covist-green);
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.4);
+}
+
+.status-offline {
+  background: #ef4444;
+}
+
+.upload-area {
+  border: 2px dashed var(--covist-green-lighter);
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  border-color: var(--covist-green);
+  background: var(--covist-green-lightest);
+}
+
+.upload-area.dragover {
+  border-color: var(--covist-green);
+  background: var(--covist-green-lightest);
+}
+
+.progress-bar {
+  background: var(--covist-green-lighter);
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, var(--covist-green) 0%, var(--covist-green-light) 100%);
+}
+
+@keyframes pulse-green {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.pulse-green {
+  animation: pulse-green 2s infinite;
 }
