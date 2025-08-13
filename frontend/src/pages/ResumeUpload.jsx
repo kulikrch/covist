@@ -331,9 +331,9 @@ const ResumeUpload = () => {
 
                 {/* Skills */}
                 <div>
-                  <Label className="text-sm font-semibold text-gray-900 mb-2 block">
+                  <div className="text-sm font-semibold text-gray-900 mb-2 block">
                     TECHNICAL SKILLS
-                  </Label>
+                  </div>
                   <div className="flex flex-wrap gap-1">
                     {extractedData.skills.technical.map((skill) => (
                       <Badge key={skill} variant="secondary" className="bg-green-100 text-green-800">
